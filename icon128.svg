@@ -1,0 +1,31 @@
+<svg width="128" height="128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad128" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="20" fill="url(#grad128)"/>
+  
+  <!-- Clock circle -->
+  <circle cx="64" cy="64" r="45" fill="none" stroke="white" stroke-width="6"/>
+  
+  <!-- Hour markers -->
+  <circle cx="64" cy="25" r="3" fill="white"/>
+  <circle cx="64" cy="103" r="3" fill="white"/>
+  <circle cx="25" cy="64" r="3" fill="white"/>
+  <circle cx="103" cy="64" r="3" fill="white"/>
+  
+  <!-- Clock hands -->
+  <path d="M 64 30 L 70 30 L 70 64 L 92 86 L 88 90 L 64 66 L 64 30 Z" fill="white"/>
+  
+  <!-- Center dot -->
+  <circle cx="64" cy="64" r="5" fill="white"/>
+  
+  <!-- Lightning bolt for productivity -->
+  <path d="M 72 85 L 65 95 L 70 95 L 68 105 L 78 92 L 73 92 L 76 85 Z" fill="#4ade80"/>
+  
+  <!-- Sparkles -->
+  <path d="M 95 35 L 96 38 L 99 39 L 96 40 L 95 43 L 94 40 L 91 39 L 94 38 Z" fill="#fbbf24"/>
+  <path d="M 33 95 L 34 98 L 37 99 L 34 100 L 33 103 L 32 100 L 29 99 L 32 98 Z" fill="#fbbf24"/>
+</svg>

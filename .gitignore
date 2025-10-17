@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Chrome Extension build artifacts (optional)
+dist/
+build/
+*.zip
+
+# Node/npm (optional)
+node_modules/
+package-lock.json
+
+# Editor configs
+.idea/
+.vscode/
