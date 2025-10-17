@@ -2,6 +2,8 @@
 
 A minimal, privacy-friendly Chrome extension that tracks time spent on websites and includes a Pomodoro timer that keeps running in the background.
 
+Built during the Claude Code event in Buenos Aires, Argentina.
+
 ## Features
 
 - Website time tracking with daily breakdown
